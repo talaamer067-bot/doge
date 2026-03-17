@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #ccff00; 
+    color: #4b0082; 
+    line-height: 1.6;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: #ff0000; 
+    margin: 40px 0;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 10px;
+    background-color: #ff00ff; 
+    border: 2px solid #000;
+}
+
+nav {
+    background-color: #0000ff; 
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 5px 20px #39ff14; 
+}
+
+.logo {
+    color: #ccff00;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.nav-links a {
+    color: #ffff00; 
+    text-decoration: underline overline;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    background-color: #ff0000;
+    color: white;
+}
+
+.btn-nav {
+    background-color: #ff4500; 
+    border: 3px dashed #ffffff;
+}
+
+.hero-home {
+    background: linear-gradient(45deg, rgba(57, 255, 20, 0.8), rgba(255, 0, 255, 0.8)), 
+                url('https://images.unsplash.com/photo-1563248835-24d9c79e61c7?auto=format&fit=cover&w=1600&h=700&q=80');
+    height: 70vh;
+}
+
+.feature-item, .package-card, .facility-item {
+    background: #778899 !important; 
+    border: 5px solid #39ff14 !important; 
+    color: #fff000 !important;
+}
+
+.package-card.premium { border-top-color: #ff00ff !important; }
+.package-card.classic { border-top-color: #00ffff !important; }
+.package-card.day { border-top-color: #ff4500 !important; }
+
+.btn-send, .btn-booking-final {
+    /* ألوان متناقضة تماماً */
+    background: #00ff00 !important;
+    color: #ff00ff !important;
+    font-weight: 900;
+    border: 4px inset #ffff00;
+}
+
+body.dark-mode {
+    background-color: #330033; 
+    color: #00ff00; 
+}
+
+body.dark-mode .feature-item {
+    background-color: #000000;
+    border-color: #ff0000;
+}
+
+footer {
+    background: #4b2c20; 
+    color: #00ff00;
+    border-top: 10px solid #ff0000;
+}
+
+input, textarea {
+    background-color: #000;
+    color: #39ff14;
+    border: 2px solid #ff00ff;
+}

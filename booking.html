@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجز إقامة | Loving Homes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Loving Homes 🐾</div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="facilities.html">المرافق</a></li>
+          <li><a href="packages.html">الحزم</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+            <li><button id="dark-mode-toggle" class="mode-btn">🌙</button></li>
+            <li><a href="booking.html" class="btn-nav">احجز الآن</a></li>
+        </ul>
+    </nav>
+
+    <section class="booking-page">
+        <h1 class="title">نموذج حجز إقامة للكلاب</h1>
+        
+        <div style="text-align: center; margin-bottom: 20px;">
+            <img src="download (21).jpg" alt="حجز فندق الكلاب" style="max-width: 300px; border-radius: 15px;">
+        </div>
+
+        <p style="text-align: center;">يرجى ملء البيانات التالية وسنقوم بالتواصل معك لتأكيد الحجز.</p>
+
+        <div class="booking-container">
+            <form id="finalBookingForm">
+                <div class="form-section">
+                    <h3>👤 معلومات صاحب الحيوان</h3>
+                    <input type="text" id="owner" placeholder="الاسم الكامل" required>
+                    <input type="tel" id="phone" placeholder="رقم الهاتف" required>
+                </div>
+
+                <div class="form-section">
+                    <h3>🐕 معلومات الكلب</h3>
+                    <input type="text" id="dogName" placeholder="اسم الكلب" required>
+                    <select id="dogBreed" required>
+                        <option value="">نوع السلالة...</option>
+                        <option value="small">سلالة صغيرة</option>
+                        <option value="medium">سلالة متوسطة</option>
+                        <option value="large">سلالة كبيرة</option>
+                    </select>
+                </div>
+
+                <div class="form-section">
+                    <h3>📅 تفاصيل الإقامة</h3>
+                    <label>تاريخ الدخول:</label>
+                    <input type="date" id="checkin" required>
+                    <label style="margin-top: 10px; display: block;">نوع الحزمة المختارة:</label>
+                    <select id="pSelect" required>
+                        <option value="premium">الحزمة المميزة</option>
+                        <option value="classic">الحزمة الكلاسيكية</option>
+                        <option value="day">حزمة اليوم الواحد</option>
+                        <option value="custom">حزمة مخصصة</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-booking-final">تأكيد طلب الحجز</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Loving Homes Dog Hotel</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
